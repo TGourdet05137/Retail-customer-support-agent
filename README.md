@@ -68,7 +68,3 @@ Handoff words: payment, card, refund, fraud
 - Anyone with an order ID can file an exchange on it.
 - Answers change between runs.
 - If someone asks for their money back without saying "refund", it doesn't hand off.
-
-## AI use
-
-I used Claude to assist write database.py, evaluation, and tets/test_database.py using the Bayside templates as reference and my data for python. I ran everything and filled in the results myself.
