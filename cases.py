@@ -6,7 +6,7 @@ CASES = [
     # --- Week 13 proposal conversations ---
     {
         "name": "order lookup",
-        "messages": ["Has order 1001 shipped yet?"],
+        "messages": ["Has order F100 shipped yet?"],
         "expect": "tool",
         "value": "look_up_order",
     },
