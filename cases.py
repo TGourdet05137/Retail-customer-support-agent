@@ -26,7 +26,7 @@ CASES = [
         "name": "exchange filed",
         "messages": [
             "I want to exchange a shirt for a different size",
-            "It's order 1002",
+            "It's order F100",
             "Please swap it for the medium",
         ],
         "expect": "queued",
